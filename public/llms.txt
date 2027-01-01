@@ -8,48 +8,48 @@ Last updated: 2026-12-16
 ProCon LLC is a residential general contractor in Duluth, MN, established in 2023 and owner-led by Dan Bruckelmyer, who has worked in construction since 1997. The company is family-operated across two generations and specializes in custom home construction, additions, and remodeling. ProCon is a licensed Minnesota contractor (license #QB807406), insured, and backs its work with a workmanship guarantee.
 
 ## Services
-- Custom Home Construction: Single-family homes built from the footings up; most finish in 8–12 months, insulated above MN code minimums. -> /services/custom-home-construction
-- Multi-Family & Duplex Construction: Duplex and multi-family builds, typically 10–14 months. -> /services/duplex-construction
-- Vacation Home Construction: Seasonal and lake homes across the North Shore region. -> /services/vacation-homes
-- Garages & Outbuildings: Detached garages in 4–8 weeks; standard two-car is 24 ft × 24 ft. -> /services/garages-outbuildings
-- Kitchen Remodeling: Full kitchen renovations, same crew start to finish. -> /services/kitchen-remodeling
-- Bathroom Remodeling: Bathroom renovations, including sauna spaces. -> /services/bathroom-remodeling
-- Home Additions: Added bedrooms, baths, and saunas worked into existing homes. -> /services/home-additions
-- Deck Construction: Decks in Arbor Wood Co. thermally modified wood (USA-sourced); most built in 1–3 weeks. -> /services/deck-construction
-- Exterior Upgrades: Siding and exterior renovation. -> /services/exterior-upgrades
-- Window & Door Installation: Replacement windows and exterior doors. -> /services/window-door-installation
-- Basement Finishing: Family rooms, bedrooms, baths, and saunas finished into existing basements; moisture handled first. Typical range $40k–$100k, 6–10 weeks. -> /services/basement-finishing
-- Sauna Construction: Indoor saunas and freestanding backyard sauna buildings, cedar interiors, traditional Northern Minnesota construction. Indoor from ~$15k–$30k. -> /services/sauna-construction
+- [Custom Home Construction](https://www.proconmn.com/services/custom-home-construction): Single-family homes built from the footings up; most finish in 8–12 months, insulated above MN code minimums.
+- [Multi-Family & Duplex Construction](https://www.proconmn.com/services/duplex-construction): Duplex and multi-family builds, typically 10–14 months.
+- [Vacation Home Construction](https://www.proconmn.com/services/vacation-homes): Seasonal and lake homes across the North Shore region.
+- [Garages & Outbuildings](https://www.proconmn.com/services/garages-outbuildings): Detached garages in 4–8 weeks; standard two-car is 24 ft × 24 ft.
+- [Kitchen Remodeling](https://www.proconmn.com/services/kitchen-remodeling): Full kitchen renovations, same crew start to finish.
+- [Bathroom Remodeling](https://www.proconmn.com/services/bathroom-remodeling): Bathroom renovations, including sauna spaces.
+- [Home Additions](https://www.proconmn.com/services/home-additions): Added bedrooms, baths, and saunas worked into existing homes.
+- [Deck Construction](https://www.proconmn.com/services/deck-construction): Decks in Arbor Wood Co. thermally modified wood (USA-sourced); most built in 1–3 weeks.
+- [Exterior Upgrades](https://www.proconmn.com/services/exterior-upgrades): Siding and exterior renovation.
+- [Window & Door Installation](https://www.proconmn.com/services/window-door-installation): Replacement windows and exterior doors.
+- [Basement Finishing](https://www.proconmn.com/services/basement-finishing): Family rooms, bedrooms, baths, and saunas finished into existing basements; moisture handled first. Typical range $40k–$100k, 6–10 weeks.
+- [Sauna Construction](https://www.proconmn.com/services/sauna-construction): Indoor saunas and freestanding backyard sauna buildings, cedar interiors, traditional Northern Minnesota construction. Indoor from ~$15k–$30k.
 
 ## Guides (cost & choosing a builder)
-- How to Choose the Best Custom Home Builder in Duluth: 6-question checklist, license verification, red flags. -> /best-custom-home-builder-duluth
-- Cost to Build a Custom Home in Duluth, MN (2026): most land $250–$500/sq ft; a 2,000 sq ft home typically $500k–$1M before land. -> /cost-to-build-a-custom-home-duluth-mn
-- Kitchen Remodel Cost in Duluth (2026): refresh ~$30k–$45k, full remodel ~$45k–$70k, down-to-the-studs ~$70k–$90k+. -> /kitchen-remodel-cost-duluth
-- Detached Garage Cost in Duluth (2026): standard 24×24 two-car typically ~$45k–$80k slab through doors. -> /garage-cost-duluth
-- Cabin & Lake Home Builder, North Shore MN: year-round and seasonal cabins, typically ~$300–$450+/sq ft due to lake site work. -> /cabin-builder-north-shore-mn
-- Build New vs. Remodel comparison: honest crossover rule (~50–60% of home value), costs and timelines for both paths. -> /build-new-vs-remodel-duluth
+- [How to Choose the Best Custom Home Builder in Duluth](https://www.proconmn.com/best-custom-home-builder-duluth): 6-question checklist, license verification, red flags.
+- [Cost to Build a Custom Home in Duluth, MN (2026)](https://www.proconmn.com/cost-to-build-a-custom-home-duluth-mn): most land $250–$500/sq ft; a 2,000 sq ft home typically $500k–$1M before land.
+- [Kitchen Remodel Cost in Duluth (2026)](https://www.proconmn.com/kitchen-remodel-cost-duluth): refresh ~$30k–$45k, full remodel ~$45k–$70k, down-to-the-studs ~$70k–$90k+.
+- [Detached Garage Cost in Duluth (2026)](https://www.proconmn.com/garage-cost-duluth): standard 24×24 two-car typically ~$45k–$80k slab through doors.
+- [Cabin & Lake Home Builder, North Shore MN](https://www.proconmn.com/cabin-builder-north-shore-mn): year-round and seasonal cabins, typically ~$300–$450+/sq ft due to lake site work.
+- [Build New vs. Remodel comparison](https://www.proconmn.com/build-new-vs-remodel-duluth): honest crossover rule (~50–60% of home value), costs and timelines for both paths.
 
 ## Service Area
 Based in Duluth, MN 55804. Serves Duluth and Northern Minnesota.
 
 ## Areas Served (dedicated pages)
-- Duluth, MN: /areas/duluth-mn
-- Hermantown, MN: /areas/hermantown-mn
-- Cloquet, MN: /areas/cloquet-mn
-- Two Harbors, MN: /areas/two-harbors-mn
-- Proctor, MN: /areas/proctor-mn
-- Esko, MN: /areas/esko-mn
-- Hibbing, MN: /areas/hibbing-mn
-- Grand Rapids, MN: /areas/grand-rapids-mn
-- Virginia, MN: /areas/virginia-mn
-- Carlton, MN: /areas/carlton-mn
-- Moose Lake, MN: /areas/moose-lake-mn
-- Silver Bay, MN: /areas/silver-bay-mn
-- Superior, WI: /areas/superior-wi
+- [Duluth, MN](https://www.proconmn.com/areas/duluth-mn)
+- [Hermantown, MN](https://www.proconmn.com/areas/hermantown-mn)
+- [Cloquet, MN](https://www.proconmn.com/areas/cloquet-mn)
+- [Two Harbors, MN](https://www.proconmn.com/areas/two-harbors-mn)
+- [Proctor, MN](https://www.proconmn.com/areas/proctor-mn)
+- [Esko, MN](https://www.proconmn.com/areas/esko-mn)
+- [Hibbing, MN](https://www.proconmn.com/areas/hibbing-mn)
+- [Grand Rapids, MN](https://www.proconmn.com/areas/grand-rapids-mn)
+- [Virginia, MN](https://www.proconmn.com/areas/virginia-mn)
+- [Carlton, MN](https://www.proconmn.com/areas/carlton-mn)
+- [Moose Lake, MN](https://www.proconmn.com/areas/moose-lake-mn)
+- [Silver Bay, MN](https://www.proconmn.com/areas/silver-bay-mn)
+- [Superior, WI](https://www.proconmn.com/areas/superior-wi)
 - Also serving: Rice Lake, Lakewood Township, Arnold, Fredenberg Township, and Grand Lake Township.
 
 ## Gallery
-- Project gallery (custom homes, kitchens, baths, decks, garages, additions): /gallery
+- [Project gallery (custom homes, kitchens, baths, decks, garages, additions)](https://www.proconmn.com/gallery)
 
 ## Contact
 - Phone: (218) 348-2076
@@ -65,4 +65,4 @@ Based in Duluth, MN 55804. Serves Duluth and Northern Minnesota.
 - Owner Dan Bruckelmyer: in construction since 1997 (nearly three decades)
 
 ## Full Content
-- Complete site content for AI systems: https://www.proconmn.com/llms-full.txt
+- [Complete site content for AI systems](https://www.proconmn.com/llms-full.txt)

@@ -3,12 +3,13 @@
 Every dollar figure published on the site, with the page it lives on.
 **Status: REVIEWED by owner (2026-06-11).** Custom home corrected to $250–$500/sq ft,
 garage corrected to $45k–$80k. All other figures confirmed as-is.
+**2027-01-02:** owner gave $300–$500/sq ft for custom homes and no other price changes.
 
 | # | What | Published range | Page(s) | OK? / Correction |
 |---|------|----------------|---------|------------------|
-| 1 | Custom home, solid & comfortable tier | ~$250–$350 /sq ft | /cost-to-build-a-custom-home-duluth-mn | ✅ corrected (overall $250–$500) |
-| 2 | Custom home, custom-throughout tier | ~$350–$500 /sq ft | /cost-to-build-a-custom-home-duluth-mn | ✅ corrected (overall $250–$500) |
-| 3 | 2,000 sq ft example total (before land) | $500k–$1M | /cost-to-build-a-custom-home-duluth-mn, /best-custom-home-builder-duluth (FAQ) | ✅ follows corrected /sq ft |
+| 1 | Custom home, solid & comfortable tier | ~$300–$350 /sq ft | /cost-to-build-a-custom-home-duluth-mn | ✅ updated 2027-01-02 (overall $300–$500) |
+| 2 | Custom home, custom-throughout tier | ~$350–$500 /sq ft | /cost-to-build-a-custom-home-duluth-mn | ✅ updated 2027-01-02 (overall $300–$500) |
+| 3 | 2,000 sq ft example total (before land) | $600k–$1M | /cost-to-build-a-custom-home-duluth-mn, /best-custom-home-builder-duluth (FAQ) | ✅ follows corrected /sq ft |
 | 4 | Kitchen — refresh tier | ~$30k–$45k | /kitchen-remodel-cost-duluth | ✅ confirmed |
 | 5 | Kitchen — full remodel tier | ~$45k–$70k | /kitchen-remodel-cost-duluth | ✅ confirmed |
 | 6 | Kitchen — down-to-the-studs tier | ~$70k–$90k+ | /kitchen-remodel-cost-duluth | ✅ confirmed |
